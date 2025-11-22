@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sturmshoot"
+version = "0.1.0"
+description = "Shooting-based eigenvalue solvers for Sturm–Liouville-like boundary value problems."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+  {name = "Your Name", email = "you@example.com"}
+]
+dependencies = [
+  "numpy",
+  "scipy",
+  "matplotlib"
+]
+
+[project.urls]
+Homepage = "https://github.com/your-username/sturmshoot"

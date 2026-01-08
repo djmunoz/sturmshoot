@@ -12,8 +12,6 @@ The core idea:
 - `sturmshoot` handles the ODE integration and wraps it in a root–finder
   to obtain eigenvalues and eigenfunctions.
 
-This is meant to be **simple, readable, and easy to hack** for custom problems.
-
 ---
 
 ## Installation
